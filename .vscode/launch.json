@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "clean-sales CLI",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "sales_cleaner.cli",
+            "args": [
+                "data/messy_sales.csv",
+                "out/clean.csv",
+                "--rejects",
+                "out/rejects.csv"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
